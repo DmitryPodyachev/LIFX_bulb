@@ -12,7 +12,9 @@ blog_language: not decided — ask the author (author writes Russian/Ukrainian)
 
 Этот файл — полный материал для статьи в блог. Здесь факты, хронология, логи, причины и решение.
 Детали опубликованы тут https://2027.pp.ua/en/blog/lifx-original-bulb-2012-tls-1-0-onboarding-python-local-control
-Обновление прошивки https://hosted.lifx.co/firmware-updater/v1.22/lifx-firmware-update-v1.22.msi
+Обновление прошивки:
+ https://hosted.lifx.co/firmware-updater/v1.22/lifx-firmware-update-v1.22.msi
+ https://hosted.lifx.co/firmware-updater/v1.22/lifx-firmware-update-v1.22.deb
 Original Aplications https://www.lifx.com/pages/desktop-onboarder
 
 ## 1. Суть в двух фразах
