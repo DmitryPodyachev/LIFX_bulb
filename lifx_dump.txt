@@ -1,0 +1,29 @@
+python3 lamp.py info --debug
+  [debug] <- 192.168.50.101 type 3 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 0200000000
+  [debug] found 192.168.50.101 mac d0:73:d5:02:8c:bf site b'LIFXV2' service 2 port 0
+Bulb 192.168.50.101  mac d0:73:d5:02:8c:bf  site b'LIFXV2'
+  [debug] <- 192.168.50.101 type 3 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 017cdd0000
+  [debug] <- 192.168.50.101 type 107 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 00000000ffffac0d0000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  label: -
+  power: on (65535)
+  hue: 0°  sat: 0%  bri: 100%  kelvin: 3500
+  [debug] <- 192.168.50.101 type 107 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 00000000ffffac0d0000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  [debug] <- 192.168.50.101 type 107 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 00000000ffffac0d0000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000100000001000000
+  vendor/product/version: 1/1/1
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000200000000000000
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000100000001000000
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000200000000000000
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000100000001000000
+  [debug] <- 192.168.50.101 type 33 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 010000000200000000000000
+  [debug] <- 192.168.50.101 type 15 mac d0:73:d5:02:8c:bf site 4c4946585632 payload 002ec38bef308613000000000000000005000100
+  host firmware: 1.5 (raw 65541)
+
+
+python3 lamp.py info --debug      # спершу це: стан, модель, прошивка
+python3 lamp.py on
+python3 lamp.py off
+python3 lamp.py bri 40
+python3 lamp.py temp 2700 60      # тепле біле, 60 %
+python3 lamp.py color 240 100 50  # синій
+python3 lamp.py color 0 100 80 --fade 3

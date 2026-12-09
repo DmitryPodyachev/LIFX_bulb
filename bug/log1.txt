@@ -1,0 +1,12 @@
+python3 ./LIFX.py "Akoroleva33"
+Local IP in bulb network: 172.16.0.2
+Password for 'Akoroleva33': 
+Sending SetAccessPoint over TLS to 172.16.0.1:56700 ...
+/opt/CL12/./LIFX.py:85: DeprecationWarning: ssl.TLSVersion.TLSv1 is deprecated
+  ctx.minimum_version = ssl.TLSVersion.TLSv1
+  TLS failed: SSLError: [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1000)
+Trying UDP (works on LIFX Original firmware) ...
+  UDP sent to 172.16.0.1:56700
+  UDP sent to 172.16.255.255:56700
+  UDP sent to 255.255.255.255:56700
+Sent. Check whether the 'LIFX Bulb ...' network disappears within ~30 s.

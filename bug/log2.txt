@@ -1,0 +1,7 @@
+python3 ./lifx_onboard2.py "Akoroleva33"
+Local IP in bulb network: 172.16.0.2
+Password for 'Akoroleva33': 
+Sending SetAccessPoint over TLS to 172.16.0.1:56700 ...
+  TLS OK: TLSv1 AES256-SHA
+  Reply: 102 bytes, message type 308
+Sent. Bulb should leave setup mode within ~30 s and join the network.
